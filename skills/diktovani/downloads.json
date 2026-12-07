@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "runtime": {
+  "name": "whisper.cpp release b5907 (commit 5eaee0c), Windows x64 CPU build",
+  "url": "https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-bin-x64.zip",
+  "sha256": "ecca07b277d943e9b9f4712856a144b857271a6b333104e511e1988e80db582b",
+  "bytes": 9168428,
+  "license": "MIT"
+ },
+ "uv": {
+  "version": "0.13.13",
+  "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-pc-windows-msvc.zip",
+  "sha256": "b656d0fee47bfac6d2656743c74131b248aaadcfa7359fa0b0c05b07d8ed576a",
+  "bytes": 15732878,
+  "license": "MIT OR Apache-2.0"
+ },
+ "python": {
+  "request": "3.12"
+ },
+ "hunspell_cs": [
+  {
+   "file": "cs_CZ.aff",
+   "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/b3a1c0be50d1ad0b404070124463fb4af90bbe39/cs_CZ/cs_CZ.aff",
+   "sha256": "7ecb20620ecd46ebd9c36f3f33e69dd4eda385cba5b2bb4e6bc396d910e297f7",
+   "bytes": 111575
+  },
+  {
+   "file": "cs_CZ.dic",
+   "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/b3a1c0be50d1ad0b404070124463fb4af90bbe39/cs_CZ/cs_CZ.dic",
+   "sha256": "d8e8c88c006fdae72dac8c85df11b0c99a773e05a4ab0fcbe92244876668ca74",
+   "bytes": 3656362
+  },
+  {
+   "file": "README_cs.txt",
+   "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/b3a1c0be50d1ad0b404070124463fb4af90bbe39/cs_CZ/README_cs.txt",
+   "sha256": "24d1d07409b62e8e6f0ee114991d4749d3e97b05ea19feca835916af67312720",
+   "bytes": 59410
+  },
+  {
+   "file": "README_en.txt",
+   "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/b3a1c0be50d1ad0b404070124463fb4af90bbe39/cs_CZ/README_en.txt",
+   "sha256": "0fe6d017aa91ffb58146d19160f8207900cc0c49d5fffef0b1a7d3a364cb29bd",
+   "bytes": 13105
+  }
+ ]
+}

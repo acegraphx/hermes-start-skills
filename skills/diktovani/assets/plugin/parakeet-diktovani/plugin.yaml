@@ -1,0 +1,5 @@
+name: parakeet-diktovani
+version: 1.0.0
+description: Ceske diktovani v Hermes Desktopu (text uz behem mluveni) a prepis hlasovek z Telegramu na mistnim modelu Parakeet (CPU, jen na tomto pocitaci); pri selhani puvodni prepis reci.
+author: Hermes start skills contributors
+kind: standalone

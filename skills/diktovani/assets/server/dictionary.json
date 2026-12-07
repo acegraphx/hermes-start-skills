@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "updated_at": "2026-12-07T12:00:00Z",
+ "terms": [
+  "Hermes",
+  "Hermes Agent",
+  "Hermes Desktop",
+  "Telegram",
+  "WhatsApp",
+  "Gmail",
+  "Google",
+  "Google Drive",
+  "ChatGPT",
+  "Claude",
+  "Codex",
+  "GitHub",
+  "Windows",
+  "Excel",
+  "Outlook",
+  "Microsoft Teams",
+  "Zoom",
+  "YouTube",
+  "LinkedIn"
+ ],
+ "replacements": [
+  {"from": "hermez", "to": "Hermes"},
+  {"from": "herms", "to": "Hermes"},
+  {"from": "herměz", "to": "Hermes"},
+  {"from": "hermez agent", "to": "Hermes Agent"},
+  {"from": "herms agent", "to": "Hermes Agent"},
+  {"from": "klod", "to": "Claude"},
+  {"from": "klód", "to": "Claude"}
+ ],
+ "blocked": []
+}

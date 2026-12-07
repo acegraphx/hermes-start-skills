@@ -26,7 +26,7 @@ PRIVATE_PATTERNS = [
     ("domovská složka na Linuxu", re.compile(r"/home/[a-z0-9_.-]+", re.I)),
     ("domovská složka na macOS", re.compile(r"/Users/(?!<)[A-Za-z0-9_.-]+")),
     ("domovská složka na Windows", re.compile(r"[A-Za-z]:\\+Users\\+(?!<)[^\\\s`'\"]+", re.I)),
-    ("IP adresa", re.compile(r"\b(?:\d{1,3}\.){3}\d{1,3}\b")),
+    ("IP adresa", re.compile(r"\b(?!127\.0\.0\.1\b)(?:\d{1,3}\.){3}\d{1,3}\b")),  # loopback 127.0.0.1 je povolen
     ("token GitHubu", re.compile(r"\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}")),
     ("API klíč", re.compile(r"\bsk-[A-Za-z0-9_-]{20,}|\bAKIA[0-9A-Z]{16}\b|\bxox[abpr]-[A-Za-z0-9-]{10,}")),
     ("telefonní číslo", re.compile(r"(?:\+420|\+421)\s?\d{3}\s?\d{3}\s?\d{3}")),
