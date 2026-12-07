@@ -30,7 +30,7 @@ Uživatel tě sem poslal, aby sis nainstaloval tento balík. Postupuj po krocíc
 
 **Krok 1.** Napiš uživateli jednou větou, co uděláš: stáhneš 7 skills z tohoto veřejného repozitáře, nakopíruješ je do svého profilu, založíš osobní wiki a položíš 2 až 3 otázky. Na souhlas nečekej, o instalaci tě požádal.
 
-**Krok 2.** Stáhni balík do dočasné složky, třeba do té, kterou vytvoří `mktemp -d`. Když funguje `git --version`, stáhni ho příkazem `git clone --depth 1 https://github.com/acegraphx/hermes-start-skills.git <dočasná složka>/hermes-start-skills`. Na macOS spusť git, jen když `xcode-select -p` skončí bez chyby; jinak by git otevřel okno s instalací vývojářských nástrojů.
+**Krok 2.** Stáhni balík do dočasné složky, třeba do té, kterou vytvoří `mktemp -d` (v terminálu Hermesu vznikne v jeho složce pro dočasné soubory). Když funguje `git --version`, stáhni ho příkazem `git clone --depth 1 https://github.com/acegraphx/hermes-start-skills.git <dočasná složka>/hermes-start-skills`. Na macOS spusť git, jen když `xcode-select -p` skončí bez chyby; jinak by git otevřel okno s instalací vývojářských nástrojů.
 
 Bez gitu stáhni ZIP `https://github.com/acegraphx/hermes-start-skills/archive/refs/heads/main.zip` (například `curl -L -o <soubor.zip> <adresa>`) a rozbal ho: na macOS a Linuxu `unzip -q <soubor.zip> -d <dočasná složka>`, na Windows `powershell.exe -NoProfile -Command "Expand-Archive -Path '<soubor.zip>' -DestinationPath '<dočasná složka>'"`. Stejně dobře poslouží Python v nástroji `execute_code` (`urllib.request` a `zipfile`). Rozbalená složka se jmenuje `hermes-start-skills-main`.
 
@@ -46,7 +46,7 @@ Nepoužívej `hermes skills install` ani `hermes skills tap`. Chodí přes API G
 
 **Krok 7.** Založ osobní wiki podle skillu `osobni-wiki`, oddíl Založení: složka, podsložky, `index.md`, `log.md` a řádek v paměti s cestou k wiki a pravidlem „poznamenej si = zápis do wiki“.
 
-**Krok 8.** Smaž dočasnou složku se staženým balíkem.
+**Krok 8.** Smaž dočasnou složku se staženým balíkem. Když Hermes mazání bez schválení nepustí a uživatel ho neschválí, nech ji být a řekni to: leží ve složce Hermesu pro dočasné soubory a Hermes ji sám smaže po 24 hodinách.
 
 **Krok 9.** Polož uživateli v jedné zprávě tři otázky a počkej na odpověď: „Jak se jmenuje vaše firma, čím se zabývá a jakou má webovou adresu?“, „Tykáte, nebo vykáte zákazníkům v e-mailech, a jak se podepisujete?“ a „Které dokumenty nebo složky mám projít, až mi napíšete ‚nastuduj si nás‘? (Můžete odpovědět i později.)“
 

@@ -27,7 +27,7 @@ Na začátku práce s wiki si přečti `index.md` a posledních zhruba 20 zázna
 1. Najdi složku Dokumenty uživatele:
    - Windows: `powershell.exe -NoProfile -Command "[Environment]::GetFolderPath('MyDocuments')"`. Dokumenty bývají přesměrované do OneDrivu, proto je neodhaduj z cesty k domovské složce;
    - macOS: `~/Documents`;
-   - Linux: `xdg-user-dir DOCUMENTS`, a když příkaz chybí, `~/Documents`.
+   - Linux: `xdg-user-dir DOCUMENTS`; když příkaz chybí nebo vrátí jen domovskou složku, `~/Documents`. Když Hermes běží ve WSL, založ wiki tam a uživateli řekni, že ji umíš přesunout do Dokumentů ve Windows.
 2. Wiki založ jako složku `Wiki` uvnitř Dokumentů. Když složka `Wiki` už existuje a není prázdná, nic do ní nepiš a zeptej se uživatele, jestli ji použít, nebo založit wiki jinde.
 3. Vytvoř podsložky `lide`, `zakaznici`, `projekty`, `postupy` a `zdroje` a soubory `index.md` a `log.md` podle šablon níže.
 4. Do paměti (nástroj `memory`) ulož jeden řádek: `Osobní wiki: <plná cesta>. „Poznamenej si“ a „zapiš si“ = zápis do wiki (skill osobni-wiki).`
