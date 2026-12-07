@@ -156,7 +156,7 @@ def check_readme(names: set[str]) -> None:
         return
     text = readme.read_text(encoding="utf-8")
     for name in sorted(names):
-        if f"**{name}**" not in text:
+        if f"| `{name}` |" not in text and f"**{name}**" not in text:
             error(f"README.md: v seznamu skills chybí {name}")
     sentence = "Nainstaluj si skills z ai.alesco.cz/skills a postupuj podle README."
     if sentence not in text:
