@@ -28,7 +28,7 @@ Pro agenta: kroky instalace jsou v oddílu Postup pro agenta hned pod tímto ods
 
 Uživatel tě sem poslal, aby sis nainstaloval tento balík. Postupuj po krocích 1 až 11 a žádný nevynechej. Nic neoznačuj za hotové, co jsi neudělal a neověřil.
 
-**Krok 1.** Napiš uživateli jednou větou, co uděláš: stáhneš 7 skills z tohoto veřejného repozitáře, nakopíruješ je do svého profilu, založíš osobní wiki a položíš 2 až 3 otázky. Na souhlas nečekej, o instalaci tě požádal.
+**Krok 1.** Napiš uživateli jednou větou, co uděláš: stáhneš 7 skills z tohoto veřejného repozitáře, nakopíruješ je do svého profilu, založíš osobní wiki a položíš 2 až 3 otázky. Na souhlas nečekej, o instalaci tě požádal. S uživatelem mluv jeho jazykem, i v krátkých průběžných zprávách.
 
 **Krok 2.** Stáhni balík do dočasné složky, třeba do té, kterou vytvoří `mktemp -d` (v terminálu Hermesu vznikne v jeho složce pro dočasné soubory). Když funguje `git --version`, stáhni ho příkazem `git clone --depth 1 https://github.com/acegraphx/hermes-start-skills.git <dočasná složka>/hermes-start-skills`. Na macOS spusť git, jen když `xcode-select -p` skončí bez chyby; jinak by git otevřel okno s instalací vývojářských nástrojů.
 
