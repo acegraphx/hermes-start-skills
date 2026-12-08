@@ -11,7 +11,7 @@
 .EXAMPLE
   powershell -NoProfile -ExecutionPolicy Bypass -File scripts\install.ps1
 .EXAMPLE
-  powershell -NoProfile -ExecutionPolicy Bypass -File scripts\install.ps1 -ModelFile D:\ggml-parakeet-tdt-0.6b-v3-cs-a2-q4_k.bin
+  powershell -NoProfile -ExecutionPolicy Bypass -File scripts\install.ps1 -ModelFile D:\ggml-parakeet-tdt-0.6b-v3-cs-a3-q4_k.bin
 #>
 param(
   [string]$InstallDir = '',

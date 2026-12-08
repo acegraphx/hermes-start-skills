@@ -2,7 +2,7 @@
 
 Kód tohoto balíku (skripty, server, plugin, testovací klient) je pod licencí MIT, stejně jako ostatní skills.
 
-## Model (stahuje se, soubor `ggml-parakeet-tdt-0.6b-v3-cs-a2-q4_k.bin`)
+## Model (stahuje se, soubor `ggml-parakeet-tdt-0.6b-v3-cs-a3-q4_k.bin`)
 
 This model is a derivative of "parakeet-tdt-0.6b-v3" by NVIDIA Corporation,
 https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3 (revision 541d1f99c6b0c3cd0b11a95167540bb8edefd82b),

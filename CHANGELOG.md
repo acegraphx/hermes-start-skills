@@ -2,6 +2,10 @@
 
 Každá verze uvádí, které skills se změnily. Při aktualizaci postupuje agent podle oddílu Aktualizace v README.
 
+## 1.1.1 – 2026-12-08
+
+- `diktovani`: nový model Parakeet `cs-a3` (GitHub Release `diktovani-model-cs-a3`, CC BY 4.0), dotrénovaný na dalších 109 min diktátů. Proti `cs-a2` na kontrolních nahrávkách obecná čeština (FLEURS) 10,81 → 10,66 % a diktáty 8,1 → 7,94 % chybovosti slov; rozdíly jsou malé. Kdo má diktování nainstalované, přejde spuštěním `scripts\swap-model.ps1` (návrat `-Revert`); nová instalace stáhne `cs-a3` sama.
+
 ## 1.1.0 – 2026-12-07
 
 - Nový skill `diktovani`: místní diktování v češtině pro Windows 10/11 x64 (živý text v Hermes Desktopu, hlasovky z Telegramu). Model Parakeet doladěný na češtinu je ke stažení z GitHub Release `diktovani-model-cs-a2` (CC BY 4.0, připsání v `skills/diktovani/NOTICE.md`).
