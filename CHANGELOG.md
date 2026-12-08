@@ -4,7 +4,7 @@ Každá verze uvádí, které skills se změnily. Při aktualizaci postupuje age
 
 ## 1.1.1 – 2026-12-08
 
-- `diktovani`: nový model Parakeet `cs-a3` (GitHub Release `diktovani-model-cs-a3`, CC BY 4.0), dotrénovaný na dalších 109 min diktátů. Proti `cs-a2` na kontrolních nahrávkách obecná čeština (FLEURS) 10,81 → 10,66 % a diktáty 8,1 → 7,94 % chybovosti slov; rozdíly jsou malé. Kdo má diktování nainstalované, přejde spuštěním `scripts\swap-model.ps1` (návrat `-Revert`); nová instalace stáhne `cs-a3` sama.
+- `diktovani`: nový model Parakeet `cs-a3` (GitHub Release `diktovani-model-cs-a3`, CC BY 4.0), trénovaný na 109 min diktátů (`cs-a2` na 35 min). Proti `cs-a2` na kontrolních nahrávkách obecná čeština (FLEURS) 10,81 → 10,66 % a diktáty 8,1 → 7,94 % chybovosti slov; rozdíly jsou malé. Kdo má diktování nainstalované, přejde spuštěním `scripts\swap-model.ps1` (návrat `-Revert`); nová instalace stáhne `cs-a3` sama.
 
 ## 1.1.0 – 2026-12-07
 
